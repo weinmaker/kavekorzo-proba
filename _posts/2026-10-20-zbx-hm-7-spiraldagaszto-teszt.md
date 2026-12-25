@@ -1,11 +1,14 @@
 ---
-layout: post
-title: "ZBX HM-7 spiráldagasztó teszt – nagyobb kapacitás, kedvezőbb ár, más felszereltség"
+title: >-
+  ZBX HM-7 spiráldagasztó teszt – nagyobb kapacitás, kedvezőbb ár, más
+  felszereltség
 date: 2026-10-20
-cover: https://www.kavekorzo.hu/images/stories/pizza/tesztek/zbx-hm-7/zbx-hm-7-dagaszto-cimlap.jpg
+cover: /kavekorzo-proba/images/bolt_ak750.png
 sound_low: https://www.kavekorzo.hu/images/videok/dagaszto-hang-1.mp4
 sound_high: https://www.kavekorzo.hu/images/videok/dagaszto-hang-2.mp4
+layout: post
 ---
+Amikor **összeszartam** magam, akkor bizony be voltam szarva, de rendesen.
 
 Aki rendszeresen süt pizzát vagy kenyeret, előbb-utóbb eljut oda, hogy egy hagyományos konyhai robotgép már nem igazán kényelmes megoldás. A spiráldagasztók felépítése alapvetően jobban illik a nagyobb hidratációjú pizzatésztákhoz és a tömörebb kelt tésztákhoz, ráadásul hosszabb dagasztás közben sem kell folyamatosan attól tartani, hogy a motor feladja a küzdelmet. A ZBX kínálatából korábban már teszteltem a HM-5TD modellt, amely a maga kategóriájában meglehetősen komoly felszereltséget kínál. Most a gyártó olcsóbb, fehér színű (több színben is kapható) HM-7 modelljét próbáltam ki.
 
