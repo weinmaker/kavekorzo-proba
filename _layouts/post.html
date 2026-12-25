@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article>
+<h1>{{ page.title }}</h1>
+<p class="meta">Józsa János · {{ page.date | date: "%Y. %m. %d." }}</p>
+{% if page.cover %}<img src="{{ page.cover }}" alt="{{ page.title | escape }}">{% endif %}
+{{ content }}
+{% if page.sound_low %}<p><strong>Hang alacsonyabb fordulatszámon:</strong></p><video controls preload="metadata" src="{{ page.sound_low }}"></video>{% endif %}
+{% if page.sound_high %}<p><strong>Hang magasabb fordulatszámon:</strong></p><video controls preload="metadata" src="{{ page.sound_high }}"></video>{% endif %}
+</article>

@@ -1,0 +1,7 @@
+title: Kávékorzó próba
+url: https://weinmaker.github.io
+baseurl: /kavekorzo-proba
+timezone: Europe/Budapest
+future: true
+permalink: /:title/
+exclude: [README.md]
